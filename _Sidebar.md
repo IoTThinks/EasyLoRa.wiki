@@ -6,3 +6,4 @@ Easy LoRa WiKi
 ## Basics
 
 ## Advanced
+### [Operation mode - RegOpMode]{https://github.com/IoTThinks/EasyLoRa/wiki/RegOpMode)
