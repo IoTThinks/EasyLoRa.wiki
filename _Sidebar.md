@@ -1,13 +1,13 @@
 Easy LoRa WiKi
 
 ## [HOME](https://github.com/IoTThinks/EasyLoRa/wiki)
-## Overview
+## 1. Overview
 
-## Basics
+## 2. Basics
 
-## Advanced
-### [Operation mode - RegOpMode](https://github.com/IoTThinks/EasyLoRa/wiki/RegOpMode)
-### [LoRa CAD Detection](https://github.com/IoTThinks/EasyLoRa/wiki/LoRa-CAD-Detection-with-Interrupt)
+## 3. Advanced
+### [3.1 Operation mode - RegOpMode](https://github.com/IoTThinks/EasyLoRa/wiki/RegOpMode)
+### [3.2 LoRa CAD Detection](https://github.com/IoTThinks/EasyLoRa/wiki/LoRa-CAD-Detection-with-Interrupt)
 
-## References
-### [References](https://github.com/IoTThinks/EasyLoRa/wiki/References)
+## 4. References
+### [4.1 References](https://github.com/IoTThinks/EasyLoRa/wiki/References)
