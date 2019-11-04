@@ -4,6 +4,11 @@ Easy LoRa Gateway is an OPEN SOURCE, **LONG RANGE** and easy-to-use LoRa Gateway
 * Facebook comunity in Vietnamese: https://www.facebook.com/groups/iotthinks/
 * This is the main wiki https://github.com/IoTThinks/EasyLoRa/wiki
 
+## License
+* FREE for personal use.
+* For commercial use, please contact us at http://iotthinks.com
+* We reserve all the rights.
+
 ### System architecture
 We use a standard architecture and make thing as simple as possible. 
 * Easy LoRa Industrial Node connects to RS485 sensors and sends messages to Easy LoRa gateway. 
