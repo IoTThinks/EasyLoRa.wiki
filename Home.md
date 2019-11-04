@@ -21,4 +21,4 @@ We do not try to do something complicated or LoRaWAN. The architecture is bellow
 * The LoRa Node sends messages to LoRa gateway.
 * The LoRa Gateway receives LoRa messages from LoRa nodes and forwards them to a public MQTT via TCP/IP.
 * MQTT server acts as a centralized message storage for multiple systems to interact with each other.
-![lora-architecture](https://user-images.githubusercontent.com/29994971/39509846-e379354c-4e11-11e8-8562-74e18c5b2291.jpg)
+![EasyLoRa](https://user-images.githubusercontent.com/29994971/68113070-772fb980-ff25-11e9-9744-d1579a301acb.png)
