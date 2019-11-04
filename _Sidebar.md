@@ -2,6 +2,8 @@ Easy LoRa WiKi
 
 ## [HOME](https://github.com/IoTThinks/EasyLoRa/wiki)
 ## 1. Overview
+### [1.1 LoRa](../wiki/User-flow)
+### [1.2 LoRa](../wiki/System-architecture)
 
 ## 2. Introduction
 ### [2.1 LoRa](../wiki/Introduction-to-LoRa)
