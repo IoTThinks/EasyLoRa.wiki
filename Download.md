@@ -5,4 +5,5 @@
 [RF_Setting_v3.35.zip](https://github.com/IoTThinks/EasyLoRa/files/3991442/RF_Setting_v3.35.zip)
 
 Setting modes
+* To set M0 and M1 to VCC to enter configuration mode.
 ![image](https://user-images.githubusercontent.com/29994971/71308876-240db980-2434-11ea-8bf3-278319fe5445.png)
