@@ -15,3 +15,4 @@ Easy LoRa WiKi
 
 ## 4. References
 ### [4.1 References](../wiki/References)
+### [4.2 Download](../wiki/Download)
