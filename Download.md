@@ -3,3 +3,6 @@
 [RF_Setting_EN_V2.7.zip](https://github.com/IoTThinks/EasyLoRa/files/3991443/RF_Setting_EN_V2.7.zip)
 * AS32: v3.35. To select English as language. 
 [RF_Setting_v3.35.zip](https://github.com/IoTThinks/EasyLoRa/files/3991442/RF_Setting_v3.35.zip)
+
+Setting modes
+![image](https://user-images.githubusercontent.com/29994971/71308876-240db980-2434-11ea-8bf3-278319fe5445.png)
