@@ -5,7 +5,7 @@
 [RF_Setting_v3.35.zip](https://github.com/IoTThinks/EasyLoRa/files/3991442/RF_Setting_v3.35.zip)
 
 Need to download CP210x for UART USB LoRa
-* [CP210x Driver](https://github.com/IoTThinks/EasyLoRa/files/4442090/CP210x.Driver.-.W.-.LDNam.zip)
+* [CP210x Driver-Win.zip](https://github.com/IoTThinks/EasyLoRa/files/4442094/CP210x.Driver-Win.zip)
 
 Setting modes
 * To set M0 and M1 to VCC to enter configuration mode.
