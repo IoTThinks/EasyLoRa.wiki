@@ -4,6 +4,9 @@
 * AS32: v3.35. To select English as language. 
 [RF_Setting_v3.35.zip](https://github.com/IoTThinks/EasyLoRa/files/3991442/RF_Setting_v3.35.zip)
 
+Need to download CP210x for UART USB LoRa
+* [CP210x Driver](https://github.com/IoTThinks/EasyLoRa/files/4442090/CP210x.Driver.-.W.-.LDNam.zip)
+
 Setting modes
 * To set M0 and M1 to VCC to enter configuration mode.
 ![image](https://user-images.githubusercontent.com/29994971/71308876-240db980-2434-11ea-8bf3-278319fe5445.png)
