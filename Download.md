@@ -1,5 +1,5 @@
 ## SX1278 datasheet
-* Semtech SX1278 datasheet:
+* Semtech SX1278 datasheet: [LoRa-SX1278-Datasheet.pdf](https://github.com/IoTThinks/EasyLoRa/files/4562437/LoRa-SX1278-Datasheet.pdf)
 
 ## UART LoRa - RF Setting
 * E32: v2.7
