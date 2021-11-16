@@ -7,7 +7,8 @@
 * AS32: v3.35 (Outdated). To select English as language. 
 [RF_Setting_v3.35.zip](https://github.com/IoTThinks/EasyLoRa/files/3991442/RF_Setting_v3.35.zip)
 * AS32-TTL100 (Nov 2020): Datasheet + RF Setting Software + Docs: [AS32-TTL-100-20201107T064815Z-001.zip](https://github.com/IoTThinks/EasyLoRa/files/5504414/AS32-TTL-100-20201107T064815Z-001.zip)
-* RF Setting software for MANY AS32 models (Nov 2021):  
+* RF Setting software for MANY AS32 models (Nov 2021):  [AS_DS 2.2.1.zip](https://github.com/IoTThinks/EasyLoRa/files/7542963/AS_DS.2.2.1.zip)
+
 
 Need to download CP210x for UART USB LoRa
 * [CP210x Driver-Win.zip](https://github.com/IoTThinks/EasyLoRa/files/4442094/CP210x.Driver-Win.zip)
