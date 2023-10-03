@@ -3,10 +3,8 @@
 
 ## UART LoRa - RF Setting
 ### E32
-* E32: v4.4
-[RF_Setting4.4.zip](https://github.com/IoTThinks/EasyLoRa/files/12793717/RF_Setting4.4.zip)
-* E32: v2.7
-[RF_Setting_EN_V2.7.zip](https://github.com/IoTThinks/EasyLoRa/files/3991443/RF_Setting_EN_V2.7.zip)
+* E32 v4.4 (Oct 2023) : [RF_Setting4.4.zip](https://github.com/IoTThinks/EasyLoRa/files/12793717/RF_Setting4.4.zip)
+* E32 v2.7: [RF_Setting_EN_V2.7.zip](https://github.com/IoTThinks/EasyLoRa/files/3991443/RF_Setting_EN_V2.7.zip)
 
 ### AS32
 * RF Setting software for MANY AS32 models (Nov 2021):  [AS_DS 2.2.1.zip](https://github.com/IoTThinks/EasyLoRa/files/7542963/AS_DS.2.2.1.zip)
