@@ -14,9 +14,9 @@
 
 
 
-Need to download CP210x for UART USB LoRa
+### CP210x driver for UART USB LoRa
 * [CP210x Driver-Win.zip](https://github.com/IoTThinks/EasyLoRa/files/4442094/CP210x.Driver-Win.zip)
 
-Setting modes
+### Setting modes
 * To set M0 and M1 to VCC to enter configuration mode.
 ![image](https://user-images.githubusercontent.com/29994971/71308876-240db980-2434-11ea-8bf3-278319fe5445.png)
